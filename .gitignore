@@ -1,0 +1,16 @@
+# ESP-IDF build output
+/build/
+sdkconfig.old
+sdkconfig.defaults
+*.log
+*.elf
+*.bin
+*.map
+
+# VSCode / Python cache
+.vscode/
+__pycache__/
+*.pyc
+
+# IDF environment files
+.idf-env.json
